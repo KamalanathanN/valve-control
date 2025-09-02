@@ -1,0 +1,29 @@
+sample:
+  description: U.S. Solid 1" Motorized Ball Valve Control using L298N H-Bridge
+  name: valve control
+common:
+  min_ram: 16
+  min_flash: 32
+  tags:
+    - gpio
+    - motor
+    - valve
+    - hardware
+  harness: console
+  harness_config:
+    type: multi_line
+    regex:
+      - "Valve controller initialized. Starting cycle."
+      - "Opening valve..."
+      - "Valve is now OPEN."
+      - "Closing valve..."
+      - "Valve is now CLOSED."
+tests:
+  sample.valve_control.basic:
+    tags:
+      - gpio
+      - hardware
+    platform_allow:
+      - teensy41
+    integration_platforms:
+      - teensy41

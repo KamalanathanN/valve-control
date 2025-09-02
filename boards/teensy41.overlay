@@ -1,0 +1,24 @@
+/*
+ * Copyright (c) 2024
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	aliases {
+		valve-in1 = &gpio_valve_in1;
+		valve-in2 = &gpio_valve_in2;
+	};
+
+	valve_control {
+		compatible = "gpio-leds";
+		gpio_valve_in1: valve_in1 {
+			gpios = <&gpio4 4 GPIO_ACTIVE_HIGH>;
+			label = "Valve IN1 Control";
+		};
+		gpio_valve_in2: valve_in2 {
+			gpios = <&gpio4 5 GPIO_ACTIVE_HIGH>;
+			label = "Valve IN2 Control";
+		};
+	};
+};
