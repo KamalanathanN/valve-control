@@ -1,9 +1,3 @@
-.. zephyr:code-sample:: valve_control
-   :name: U.S. Solid Motorized Ball Valve Control
-   :relevant-api: gpio_interface
-
-   Control a U.S. Solid 1" Motorized Ball Valve using L298N H-Bridge and Teensy 4.1
-
 Overview
 ********
 
